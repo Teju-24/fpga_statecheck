@@ -1,4 +1,5 @@
-streamlit 
+streamlit
+streamlit-pdf 
 networkx 
 matplotlib 
 fpdf 
